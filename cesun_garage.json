@@ -1,0 +1,14 @@
+[
+    {
+        "brand": "Carro",
+        "model": "carro1",
+        "type": "Car",
+        "num_doors": 3
+    },
+    {
+        "brand": "Honda",
+        "model": "Civic",
+        "type": "Car",
+        "num_doors": 4
+    }
+]
